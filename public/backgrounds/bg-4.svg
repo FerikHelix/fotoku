@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <linearGradient id="pastel-wash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="50%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#ccfbf1" />
+    </linearGradient>
+    <radialGradient id="soft-blush" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mint-glow" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#pastel-wash)" />
+  <rect width="1600" height="1200" fill="url(#soft-blush)" />
+  <rect width="1600" height="1200" fill="url(#mint-glow)" />
+</svg>

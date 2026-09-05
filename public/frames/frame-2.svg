@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <style>
+      .polaroid-title { font-family: 'Outfit', 'Brush Script MT', cursive, sans-serif; font-size: 52px; fill: #1e293b; font-weight: 600; letter-spacing: 2px; }
+      .polaroid-sub { font-family: 'Inter', sans-serif; font-size: 20px; fill: #64748b; letter-spacing: 1px; }
+    </style>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Polaroid Matte White Frame with 4:3 cutout (180, 60, 1240, 930) -->
+  <path fill="#fdfbf7" fill-rule="evenodd" d="M 0 0 H 1600 V 1200 H 0 Z M 180 60 V 990 H 1420 V 60 Z" />
+
+  <!-- Inner cutout subtle bevel -->
+  <rect x="178" y="58" width="1244" height="934" fill="none" stroke="#e2e8f0" stroke-width="4" />
+
+  <!-- Bottom Polaroid Chin Details -->
+  <text x="210" y="1085" class="polaroid-title">Fotoku</text>
+  <text x="210" y="1120" class="polaroid-sub">Memories captured locally</text>
+
+  <!-- Camera doodle icon on the bottom right -->
+  <g transform="translate(1330, 1050) scale(1.6)" stroke="#475569" stroke-width="2" fill="none">
+    <rect x="2" y="7" width="28" height="20" rx="4" />
+    <circle cx="16" cy="17" r="6" />
+    <circle cx="23" cy="11" r="1.5" fill="#475569" />
+    <path d="M10 7 L12 4 H20 L22 7" />
+  </g>
+</svg>

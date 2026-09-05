@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="30%" stop-color="#fff2b2" />
+      <stop offset="60%" stop-color="#c59b27" />
+      <stop offset="100%" stop-color="#9a7419" />
+    </linearGradient>
+    <style>
+      .gold-title { font-family: 'Georgia', serif; font-size: 32px; fill: url(#gold-grad); letter-spacing: 6px; text-anchor: middle; font-weight: bold; }
+    </style>
+  </defs>
+
+  <!-- Dark outer border with 4:3 cutout -->
+  <path fill="#08090d" fill-rule="evenodd" d="M 0 0 H 1600 V 1200 H 0 Z M 100 80 V 1120 H 1500 V 80 Z" />
+
+  <!-- Outer Gold Border -->
+  <rect x="80" y="60" width="1440" height="1080" fill="none" stroke="url(#gold-grad)" stroke-width="4" />
+
+  <!-- Inner Gold Border -->
+  <rect x="100" y="80" width="1400" height="1040" fill="none" stroke="url(#gold-grad)" stroke-width="1.5" />
+
+  <!-- Corner Ornamental Squares -->
+  <rect x="72" y="52" width="20" height="20" fill="url(#gold-grad)" />
+  <rect x="1508" y="52" width="20" height="20" fill="url(#gold-grad)" />
+  <rect x="72" y="1128" width="20" height="20" fill="url(#gold-grad)" />
+  <rect x="1508" y="1128" width="20" height="20" fill="url(#gold-grad)" />
+
+  <!-- Top Center Ornamental Crest -->
+  <text x="800" y="50" class="gold-title">♦ FOTOKU STUDIO ♦</text>
+</svg>

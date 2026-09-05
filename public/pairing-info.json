@@ -1,0 +1,9 @@
+{
+  "lanIp": "192.168.0.173",
+  "httpPort": 4321,
+  "wsPort": 4322,
+  "lanUrl": "http://192.168.0.173:4321",
+  "adminUrl": "http://192.168.0.173:4321/admin?code=313397",
+  "pairCode": "313397",
+  "updatedAt": 1788597665784
+}

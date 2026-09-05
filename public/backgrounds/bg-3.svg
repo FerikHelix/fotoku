@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <linearGradient id="cyber-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090a1a" />
+      <stop offset="60%" stop-color="#140b2e" />
+      <stop offset="100%" stop-color="#2d0b42" />
+    </linearGradient>
+    <pattern id="perspective-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-opacity="0.25" />
+    </pattern>
+    <radialGradient id="cyber-glow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#cyber-bg)" />
+  <rect width="1600" height="1200" fill="url(#perspective-grid)" />
+  <rect width="1600" height="1200" fill="url(#cyber-glow)" />
+</svg>

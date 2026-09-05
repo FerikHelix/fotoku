@@ -1,0 +1,39 @@
+---
+import '../styles/global.css';
+import { BoothExperience } from '../components/booth/BoothExperience';
+---
+
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Fotoku — Photo Booth</title>
+    <meta
+      name="description"
+      content="Self-service photo booth experience. Pose, choose style, and snap photos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-booth-bg text-slate-100 min-h-screen flex flex-col justify-between selection:bg-pink-500 selection:text-white relative overflow-x-hidden p-4 sm:p-6 lg:p-8">
+    {/* Subtle ambient lighting glows */}
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-pink-500/10 blur-[150px] rounded-full pointer-events-none -z-10" />
+
+    {/* Main Customer Photo Booth Island */}
+    <main class="flex-1 w-full max-w-7xl mx-auto flex flex-col items-center justify-center">
+      <BoothExperience client:load />
+    </main>
+
+    {/* Discreet Bottom Bar */}
+    <footer class="w-full max-w-6xl mx-auto pt-6 flex items-center justify-between text-xs text-zinc-600">
+      <span>Fotoku — by FerikHelix</span>
+      <a href="/" class="hover:text-zinc-400 transition-colors">Exit Booth</a>
+    </footer>
+  </body>
+</html>

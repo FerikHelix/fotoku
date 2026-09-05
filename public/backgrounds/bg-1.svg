@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <radialGradient id="studio-noir" cx="50%" cy="50%" r="70%" fx="50%" fy="40%">
+      <stop offset="0%" stop-color="#2a2e45" />
+      <stop offset="50%" stop-color="#151722" />
+      <stop offset="100%" stop-color="#0a0b10" />
+    </radialGradient>
+    <pattern id="dot-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1.5" fill="#ffffff" fill-opacity="0.04" />
+    </pattern>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#studio-noir)" />
+  <rect width="1600" height="1200" fill="url(#dot-grid)" />
+</svg>
